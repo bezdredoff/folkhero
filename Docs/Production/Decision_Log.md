@@ -331,3 +331,7 @@ See [Environment and States](../Art/Act_I_Environment_and_States.md) and [Produc
 ## 2026-10-18 — Village layout and concept continuation
 
 User approved exactly 23 households (HH-01–09 plus HH-10–23), functional yard assignments, dry ridge/lower terrace, field/pasture/utility access, no village church and burial ground on a hill by the lake beyond the forest. Initial four-house art was insufficient; rectilinear schematic was rejected for estate-road crossings and terrain mismatch. Revised terrain schematic accepted; full generated image remains provisional, not proof of 23 mapped estates. Preserve all 20 new PNGs, earlier variants and bridge with unreviewed status. Outdoor hearth explicitly accepted; other utility sheets retain their scale/view caveats. See [plan](../Art/Act_I_Village_Plan.md) and [review](../Art/Village_Concept_Review.md).
+
+## 2026-12-13 — Expedition decisions
+
+The [expedition rules](../GameDesign/Expeditions.md) supersede generic safe-point flask refills. Keep cooldowns without mana. One health flask refills at home and springs. The needle’s eye supports a round trip to the current hub with a simple opening effect. Separate material storage is provisional. Group victory bonuses are optional. Supernatural mound depth must be finite and balanced. Numerical tuning remains open.

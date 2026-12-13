@@ -341,9 +341,9 @@ Wet has no resistance stat because it is a state.
 ## Healing/death grammar
 
 ### Healing
-- limited healing charges;
-- safe-point restoration;
-- possible partial between-fight recovery;
+- one reusable health flask with limited charges. No mana or mana flask.
+- refill at home (the current community hub) and at springs.
+- any future between-fight health recovery is separate from flask charges.
 - build-based healing later.
 
 ### Death
