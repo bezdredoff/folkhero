@@ -28,3 +28,7 @@ These are exploration ideas, outside the approved roster and balance rules.
 - Test hovering hostile manifestations with red fire, white frost, blue lightning, green poison and violet curse. Pair tint with motion and sound. Keep silhouettes readable over water. Wet remains a state. Territorial spirits retain their own pact rules.
 - Let burrowing insects breach an old chamber through clay. Contrast tunnels and roots with the constructed burial chamber. Research foreign river-trade finds before attributing a burial to Scandinavians. Keep the village burial ground separate.
 - Use rivers and ponds to shape routes. Signal blocked woodland with fallen trunks or exposed root walls. Test whether players can distinguish shallow crossings, deep channels and blocked banks from the gameplay camera before moving.
+
+## Rare regional descent
+
+[Copper Mountain](Copper_Mountain.md) pairs a finite descent with seasonal marsh encounters. Preserve the same expedition state across a needle’s eye round trip, including any agreement reached with its guardian.

@@ -163,11 +163,20 @@ A favorite weapon may survive most or all of the campaign.
 
 ## Rarity
 
-Use fewer rarity tiers than Diablo-style loot rain.
+Use four equipment tiers. A player who missed the introduction must still be able to rank a drop.
 
-Working expectation:
-- about 3 meaningful tiers;
-- exact naming/presentation TBD.
+| Rank | Label | UI accent | Frame cue |
+|---|---|---|---|
+| 1 | Common | White `#E5E5E5` | Plain |
+| 2 | Rare | Blue `#489BFF` | One stitched motif |
+| 3 | Epic | Purple `#B875FF` | Paired corner motifs |
+| 4 | Legendary | Orange `#FF982E` | Full embroidered border |
+
+Show the ordered scale on first non-common pickup and keep it available in item help. Use the same labels and accents on ground drops, in bags, shops and comparisons. Pair color with text and a frame cue. Decorative stitches convey rank only. Show equipped gameplay ornaments separately.
+
+Unique is an independent property of named items. A Rare unique keeps its blue frame and carries a separate Unique label. It has no fifth rank. Neither rank nor uniqueness guarantees an upgrade.
+
+Test without the introduction, in grayscale and against wet ground and snow. Ask players to order four drops and identify a Rare unique beside an ordinary Epic. Tune contrast and frame detail at gameplay size before locking swatches.
 
 Rarity should not override the more important questions:
 - does this item support my build?
