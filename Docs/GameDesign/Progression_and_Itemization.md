@@ -285,9 +285,9 @@ No Wet resistance.
 ## Healing
 
 Baseline:
-- limited healing charges/flask-style resource;
-- refill/recovery at safe points;
-- possible partial health recovery between fights;
+- one reusable health flask with limited charges. No mana or mana flask.
+- refill at home (the current community hub) and at springs.
+- any future between-fight health recovery is separate from flask charges.
 - build-based healing later.
 
 Avoid a large potion/food inventory.
@@ -332,3 +332,7 @@ The progression system is successful if:
 - farming is rewarding without producing inventory clutter;
 - the player can understand why their build is strong in Wet/Cold/Shock/etc.;
 - co-op guests keep meaningful character progress without corrupting campaign ownership.
+
+## Field rewards
+
+For now, materials use separate storage and consume no equipment slots. Keep character ownership in co-op. Some groups can grant a bonus on victory. Ordinary rewards should remain useful even without that bonus. See [expedition tests](Expeditions.md).
