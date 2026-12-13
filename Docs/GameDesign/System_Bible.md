@@ -308,7 +308,7 @@ Base Item
 
 Do not make rarity the main identity of equipment.
 
-Use fewer rarity tiers than classic loot-rainbow systems.
+Use four [equipment tiers](Progression_and_Itemization.md#rarity). Keep unique identity independent of tier.
 
 ## Progression grammar
 

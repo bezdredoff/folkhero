@@ -98,7 +98,7 @@ Avoid constant stat-stick replacement.
 ### Rarity
 **Decision:** Use fewer rarity tiers because loot is less frequent/more meaningful.
 
-Exact naming remains open.
+Superseded by the four-tier decision of 2026-12-13 below.
 
 ### Crafting
 **Decision:** Eventual actions:
@@ -239,7 +239,7 @@ No sale of power, ornaments, loot, energy or progression acceleration.
 
 These are intentionally not locked yet:
 - final class names;
-- exact rarity names/colors;
+- rarity contrast testing and drop rates;
 - exact networking technology;
 - exact target-selection algorithm;
 - exact status/affinity numeric thresholds;
@@ -335,3 +335,9 @@ User approved exactly 23 households (HH-01–09 plus HH-10–23), functional yar
 ## 2026-12-13 — Expedition decisions
 
 The [expedition rules](../GameDesign/Expeditions.md) supersede generic safe-point flask refills. Keep cooldowns without mana. One health flask refills at home and springs. The needle’s eye supports a round trip to the current hub with a simple opening effect. Separate material storage is provisional. Group victory bonuses are optional. Supernatural mound depth must be finite and balanced. Numerical tuning remains open.
+
+## 2026-12-13 — Rarity, marsh lizards and regional tales
+
+Adopt [four equipment tiers](../GameDesign/Progression_and_Itemization.md#rarity) with independent uniqueness. This replaces the provisional three-tier estimate. Keep drops selective.
+
+Adopt the [seasonal lizard family and Copper Mountain](../GameDesign/Copper_Mountain.md) as design direction. Preserve a peaceful route with Медная Пані, a Яшчур-inspired quest and understated local humor. Dragons remain hearsay. Encounter counts, quest branches and dialogue are proposals. No expansion of PP-01 or the vertical slice.

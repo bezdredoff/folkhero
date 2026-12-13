@@ -196,7 +196,7 @@ A good axe or spear found early can remain useful if the player:
 
 Do not make progression depend on replacing a weapon every few minutes because a new drop has a larger raw number.
 
-Rarity should use fewer tiers than a classic common/magic/rare/legendary ladder. Exact names are still open.
+Use [Common, Rare, Epic and Legendary](Progression_and_Itemization.md#rarity). Uniqueness is independent of rank.
 
 ## Crafting scope
 
@@ -610,7 +610,7 @@ The slice passes if replaying it with different ornaments and weather is genuine
 ## Current open items
 
 These are not blockers for design lock and should be solved through prototype/research:
-- exact rarity tier names and presentation;
+- rarity cue readability at gameplay size and drop rates;
 - exact Warrior/Vedun final names and visual identity;
 - exact networking technology;
 - exact target-scoring/input implementation;
