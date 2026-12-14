@@ -30,6 +30,12 @@ See:
 - [Vertical Slice Specification](./Docs/GameDesign/Vertical_Slice_Spec.md)
 - [Technical Bible](./Docs/Technical/Technical_Bible.md)
 - [Art Bible](./Docs/Art/Art_Bible.md)
+- [Selected Act I Concept Gallery](./References/Targets/Act_I_Pilot/README.md)
+- [Concept Pilot Review and Remaining Work](./Docs/Art/Concept_Pilot_Review.md)
+- [Act I Village Design](./Docs/Art/Act_I_Village_Design.md)
+- [Act I Community and Households](./Docs/Vision/Act_I_Community.md)
+- [Act I Character Briefs](./Docs/Art/Act_I_Character_Briefs.md)
+- [Act I Evidence Dossier](./References/Act_I_Evidence_Dossier.md)
 - [Production Roadmap](./Docs/Production/Production_Roadmap.md)
 - [PP-01 Production Foundation](./Docs/Production/PP-01_Production_Foundation.md)
 - [Decision Log](./Docs/Production/Decision_Log.md)
@@ -194,3 +200,7 @@ Enemy #3: substantially faster
 ```
 
 If every new enemy, weapon, quest or encounter costs the same as the first, the production system is failing even if visible content is increasing.
+
+## 2026-10-18 — Village layout and concept continuation
+
+[Accepted 23-household village plan](Docs/Art/Act_I_Village_Plan.md) · [Village concept review](Docs/Art/Village_Concept_Review.md) · [New image gallery](References/Targets/Act_I_Village/README.md) · [Terrain map](References/Targets/Act_I_Village/Layout/village-terrain-selected.svg).

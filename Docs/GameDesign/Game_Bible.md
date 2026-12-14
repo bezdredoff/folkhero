@@ -196,7 +196,7 @@ A good axe or spear found early can remain useful if the player:
 
 Do not make progression depend on replacing a weapon every few minutes because a new drop has a larger raw number.
 
-Rarity should use fewer tiers than a classic common/magic/rare/legendary ladder. Exact names are still open.
+Use [Common, Rare, Epic and Legendary](Progression_and_Itemization.md#rarity). Uniqueness is independent of rank.
 
 ## Crafting scope
 
@@ -254,12 +254,20 @@ There must still be deliberate repeatable farming space:
 
 Farm loops should emphasize useful materials, ornaments and occasional meaningful gear rather than floods of disposable items.
 
+### Expedition rewards and return
+
+Store materials separately from equipment for now. Some encounters may grant a group victory bonus. Players can skip ordinary groups without losing access to the dungeon ending.
+
+The needle’s eye links the expedition to the current hub in both directions. Returning resumes the same dungeon at the opening point. Keep the opening effect simple. Burial mounds can be supernaturally deep. Each run has a finite route and an ending.
+
+See [expedition rules and playtests](Expeditions.md).
+
 ## Health, healing and death
 
 ### Healing
-- limited healing charges/flask-style resource per outing/quest;
-- recovery at safe points;
-- possible limited between-fight recovery;
+- one reusable health flask with limited charges. No mana or mana flask.
+- refill at home (the current community hub) and at springs.
+- any future between-fight health recovery is separate from flask charges.
 - later builds may add regeneration, healing or lifesteal.
 
 Avoid a large consumable inventory.
@@ -602,7 +610,7 @@ The slice passes if replaying it with different ornaments and weather is genuine
 ## Current open items
 
 These are not blockers for design lock and should be solved through prototype/research:
-- exact rarity tier names and presentation;
+- rarity cue readability at gameplay size and drop rates;
 - exact Warrior/Vedun final names and visual identity;
 - exact networking technology;
 - exact target-scoring/input implementation;

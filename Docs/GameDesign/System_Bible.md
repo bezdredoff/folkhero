@@ -308,7 +308,7 @@ Base Item
 
 Do not make rarity the main identity of equipment.
 
-Use fewer rarity tiers than classic loot-rainbow systems.
+Use four [equipment tiers](Progression_and_Itemization.md#rarity). Keep unique identity independent of tier.
 
 ## Progression grammar
 
@@ -341,9 +341,9 @@ Wet has no resistance stat because it is a state.
 ## Healing/death grammar
 
 ### Healing
-- limited healing charges;
-- safe-point restoration;
-- possible partial between-fight recovery;
+- one reusable health flask with limited charges. No mana or mana flask.
+- refill at home (the current community hub) and at springs.
+- any future between-fight health recovery is separate from flask charges.
 - build-based healing later.
 
 ### Death

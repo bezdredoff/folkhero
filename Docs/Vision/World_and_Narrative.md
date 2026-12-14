@@ -331,3 +331,9 @@ Use major rulers mostly through:
 Do not turn the game into a dialogue-heavy court RPG.
 
 Hack-and-slash remains the primary experience.
+
+## Humor and local knowledge
+
+Give villagers room for dry jokes, tall tales and affectionate exaggeration. Let the speaker have a reason to tell the story. A player unfamiliar with the reference should still understand the joke. Leave grief and sacrifice room to land.
+
+In [Copper Mountain](../GameDesign/Copper_Mountain.md), a boast about fighting lizards foreshadows a real encounter. The merchant's story about Kraków leaves dragons unconfirmed. Keep the territorial spirit's motives independent of either joke.
